@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky-header">
+        <nav class="navbar">
+            <a href="#" class="logo nav-tab active" data-target="home">YourName</a>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-tab active" data-target="home">Home</a></li>
+                <li><a href="#" class="nav-tab" data-target="about">About</a></li>
+                <li><a href="#" class="nav-tab" data-target="skills">Skills</a></li>
+                <li><a href="#" class="nav-tab" data-target="projects">Projects</a></li>
+                <li><a href="#" class="nav-tab" data-target="gallery">Gallery</a></li>
+                <li><a href="#" class="nav-tab" data-target="experience">Experience</a></li>
+                <li><a href="#" class="nav-tab" data-target="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME VIEW (Visible by default with a large photo) -->
+        <section id="home" class="page-section active">
+            <div class="hero-split">
+                <div class="hero-text">
+                    <span class="badge">Welcome to my portfolio</span>
+                    <h1>Hi, I'm <span class="highlight">Victor Imbai Modole</span></h1>
+                    <p class="subtitle">Web Developer, Designer & Creative Problem Solver</p>
+                    <p class="hero-desc">As a dedicated web developer, designer, and creative problem solver, I am
+                        passionate about bridging the gap between
+                        aesthetic appeal and seamless functionality. Every day, I craft clean, responsive websites and
+                        digital experiences that
+                        are built to perform effortlessly across every device and screen size. By combining thoughtful
+                        design principles with
+                        modern development practices, I focus on turning complex ideas into intuitive, user-friendly
+                        realities that engage
+                        visitors and leave a lasting impression. Whether I am building a platform from the ground up or
+                        refining an existing
+                        interface, my goal is to deliver purposeful solutions that stand out. Please feel free to click
+                        any link in the top bar
+                        to explore my background, skills, projects, and gallery to see how I bring these concepts to
+                        life..</p>
+                    <div class="hero-buttons">
+                        <button class="btn nav-trigger" data-target="projects">View Projects</button>
+                        <button class="btn btn-outline nav-trigger" data-target="about">About Me</button>
+                    </div>
+                </div>
+                <div class="hero-image-box">
+                    <img src="1.jpg" alt="My Portrait" class="large-profile-pic">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT VIEW -->
+        <section id="about" class="page-section container">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Welcome to my portfolio! As a passionate web developer, designer, and creative problem solver, I
+                        focus on building
+                        functional, user-friendly projects from scratch. I craft clean, responsive websites and digital
+                        experiences, taking
+                        great pride in turning complex ideas into simple, attractive designs that work effortlessly
+                        across every device.</p>
+                    <p>Because the digital landscape is always evolving, I am committed to constantly sharpening my
+                        craft. When I am not
+                        actively building projects, I enjoy exploring new tools, learning modern techniques, and
+                        capturing moments through photography to inspire my eye for visual composition. Feel free to
+                        click any link in the top bar
+                        to explore my
+                        background, skills, projects, and gallery.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h3>10+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>2+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>100%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>24/7</h3>
+                        <p>Ready to Learn</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS VIEW -->
+        <section id="skills" class="page-section container">
+            <h2>Skills & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Design</h3>
+                    <p>UI/UX Layout, Wireframing, Typography, Color Theory</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools</h3>
+                    <p>VS Code, Git, GitHub, Browser DevTools</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS VIEW -->
+        <section id="projects" class="page-section container">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="2.jpg" alt="Project One" class="project-img">
+                    <div class="card-body">
+                        <h3>Project One</h3>
+                        <p>A full breakdown of the problem you solved, the design choices made, and the tools used to
+                            launch it.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <a href="#" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="3.jpg" alt="Project Two" class="project-img">
+                    <div class="card-body">
+                        <h3>Project Two</h3>
+                        <p>Description of your role, key features built from scratch, and the measurable results
+                            achieved.</p>
+                        <div class="tags">
+                            <span>Design</span>
+                            <span>Responsive</span>
+                        </div>
+                        <a href="#" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="4.jpg" alt="Project Three" class="project-img">
+                    <div class="card-body">
+                        <h3>Project Three</h3>
+                        <p>Another highlight piece from your work showing attention to detail, clean layout, and
+                            performance.</p>
+                        <div class="tags">
+                            <span>Web App</span>
+                            <span>UI/UX</span>
+                        </div>
+                        <a href="#" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY VIEW -->
+        <section id="gallery" class="page-section container">
+            <h2>Photo Gallery</h2>
+            <p class="section-intro">A collection of my visual work, snapshots, and creative highlights.</p>
+            <div class="carousel-3d-scene">
+                <div class="carousel-3d-ring">
+                    <div class="carousel-3d-item" style="--i: 1;"><img src="5.jpg" alt="Gallery Image 5"></div>
+                    <div class="carousel-3d-item" style="--i: 2;"><img src="6.jpg" alt="Gallery Image 6"></div>
+                    <div class="carousel-3d-item" style="--i: 3;"><img src="7.jpg" alt="Gallery Image 7"></div>
+                    <div class="carousel-3d-item" style="--i: 4;"><img src="8.jpg" alt="Gallery Image 8"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCE VIEW -->
+        <section id="experience" class="page-section container">
+            <h2>Experience & Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="date">2025 – Present</span>
+                    <h3>Freelance Web Designer & Developer</h3>
+                    <p>Building custom websites, landing pages, and digital portfolios for clients and personal
+                        projects.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2023 – 2025</span>
+                    <h3>Junior Developer / Student</h3>
+                    <p>Learned core web standards, practiced building responsive layouts, and collaborated on team
+                        builds.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT VIEW -->
+        <section id="contact" class="page-section container">
+            <h2>Get In Touch</h2>
+            <p class="section-intro">Have a question, project idea, or opportunity? Message me directly on WhatsApp,
+                Instagram,
+                or Facebook.</p>
+            <div class="contact-wrapper">
+                <form class="contact-form" action="mailto:victormodole136@gmail.com" method="post" enctype="text/plain">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Email</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Connect With Me</h3>
+                    <p class="social-intro">Click any button below to open my account directly:</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/254758718323" target="_blank" rel="noopener" class="social-btn whatsapp">
+                            Chat on WhatsApp
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn instagram">
+                            Follow on Instagram
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" class="social-btn facebook">
+                            Connect on Facebook
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Victor Imbai Portfolio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
